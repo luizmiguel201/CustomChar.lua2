@@ -1,24 +1,73 @@
 local Tabela = {
-    PlayerPermission = {
-        ["yimfwp"] = {Tier = 2000, UserId = 3180668314},        -- eu
-        ["Zzsdffttxxghy40"] = {Tier = 2000, UserId = 5390653435}, -- zzs
-    },
-    CharacterTier = {
-        ["Enrico"] = {Tier = 1},
-        ["DIO"] = {Tier = 1},
-        ["Madara"] = {Tier = 1},
-        ["Koku"] = {Tier = 1},
-        ["Yori"] = {Tier = 1},
-        ["Meliodas"] = {Tier = 1},
-        ["Goku"] = {Tier = 1},
-        ["TOP"] = {Tier = 1},
-        ["Giorno"] = {Tier = 1},
-        ["Hakaishin"] = {Tier = 1},
-        ["Boss"] = {Tier = 1},
-        ["JP6"] = {Tier = 1},
-        ["Gojo"] = {Tier = 1},
-        -- todos liberados para vocês
-    }
+	PlayerPermission = {
+		["yimfwp"] = {
+			Tier = 2000
+		},
+
+		["Luffychuteiras"] = {
+			Tier = 2000
+		},
+	},
+	
+	CharacterTier = {
+
+		["Enrico"] = {
+			Tier = 1,
+			Permission = {3180668314, 7409839282}
+		},
+
+		["DIO"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Madara"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Koku"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Yori"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Meliodas"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Goku"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["TOP"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Giorno"] = {
+			Tier = 1050,
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Hakaishin"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Boss"] = {
+			Permission = {3180668314, 7409839282}
+		},
+
+		["JP6"] = {
+			Tier = 1,
+			Permission = {3180668314, 7409839282}
+		},
+
+		["Gojo"] = {
+			Tier = 1,
+			Permission = {3180668314, 7409839282}
+		},
+	}
 }
 
 return Tabela
+
